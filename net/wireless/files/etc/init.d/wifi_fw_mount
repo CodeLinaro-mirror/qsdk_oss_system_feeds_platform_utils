@@ -784,10 +784,14 @@ mount_wifi_fw (){
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/regdb.bin .
 			fi
 			ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/qdss_trace_config.bin .
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/aux.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/aux_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/aux_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/aux.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/aux.bin .
 			fi
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/mcss.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/mcss_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/mcss_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9625/mcss.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625/mcss.bin .
 			fi
 
@@ -809,10 +813,14 @@ mount_wifi_fw (){
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/regdb.bin .
 			fi
 			ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/qdss_trace_config.bin .
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/aux.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/aux_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/aux_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/aux.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/aux.bin .
 			fi
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/mcss.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/mcss_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/mcss_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9625_v2/mcss.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9625_v2/mcss.bin .
 			fi
 
@@ -834,10 +842,14 @@ mount_wifi_fw (){
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/regdb.bin .
 			fi
 			ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/qdss_trace_config.bin .
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/aux.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/aux_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/aux_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/aux.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/aux.bin .
 			fi
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/mcss.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/mcss_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/mcss_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9589/mcss.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589/mcss.bin .
 			fi
 
@@ -859,10 +871,14 @@ mount_wifi_fw (){
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/regdb.bin .
 			fi
 			ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/qdss_trace_config.bin .
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/aux.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/aux_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/aux_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/aux.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/aux.bin .
 			fi
-			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/mcss.bin ]; then
+			if [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/mcss_ucode.bin ]; then
+				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/mcss_ucode.bin .
+			elif [ -e /lib/firmware/$arch/WIFI_FW/qcn9589_v2/mcss.bin ]; then
 				ln -s /lib/firmware/$arch/WIFI_FW/qcn9589_v2/mcss.bin .
 			fi
 
